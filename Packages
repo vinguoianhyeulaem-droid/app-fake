@@ -6,13 +6,13 @@ Maintainer: Nepeta
 Author: Nepeta
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.1.25
+Version: 0.1.30
 Installed-Size: 448
-Filename: ./debs/me.nepeta.relocate_0.1.25_iphoneos-arm64.deb
-Size: 94414
-MD5sum: 5a01929ddc60d72f3eab7ed0600ee56e
-SHA1: e7619f9306c058fcd6907c360478397e92f49599
-SHA256: fd5e0f9b4fa01a1ef91bd81062d6e66b75c96ae78114d5f0cbd7b55cfd52f7c0
+Filename: ./debs/me.nepeta.relocate_0.1.30_iphoneos-arm64.deb
+Size: 94960
+MD5sum: b6acd6d3c98367b6249a8d99adbfaaec
+SHA1: 761e96a76153ac9ee31eced4ae552620367a8be2
+SHA256: bf214b6bd4cdd690d93888ed76c055f90748862bf5f3c549b293fc948c71cb13
 
 Package: xyz.cypwn.applist
 Maintainer: CyPwn
