@@ -8,11 +8,11 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.1.25
 Installed-Size: 448
-Filename: ./debs/com.tng.relocate_0.1.25_iphoneos-arm64.deb
-Size: 95832
-MD5sum: 141cff03fd67a1d03ebdeaa4e4388c19
-SHA1: de38bf6d9ff86451b85e138608c364485c5cfd2e
-SHA256: a608e5ec366da81a70fa0a05e59499d6de67c8efdba287cf071810ea67418b7d
+Filename: ./debs/me.nepeta.relocate_0.1.25_iphoneos-arm64.deb
+Size: 94414
+MD5sum: 5a01929ddc60d72f3eab7ed0600ee56e
+SHA1: e7619f9306c058fcd6907c360478397e92f49599
+SHA256: fd5e0f9b4fa01a1ef91bd81062d6e66b75c96ae78114d5f0cbd7b55cfd52f7c0
 
 Package: xyz.cypwn.applist
 Maintainer: CyPwn
