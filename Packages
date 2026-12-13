@@ -1,18 +1,18 @@
 Package: me.nepeta.relocate
 Name: TNG GPS
-Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 11.0), applist, com.rpetrich.rocketbootstrap (>= 0.1.7)
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 11.0), com.rpetrich.rocketbootstrap (>= 0.1.7)
 Description: Minimalist GPS spoofer (free)
 Maintainer: Nepeta
 Author: Nepeta
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.1.30
-Installed-Size: 448
-Filename: ./debs/me.nepeta.relocate_0.1.30_iphoneos-arm64.deb
-Size: 94960
-MD5sum: b6acd6d3c98367b6249a8d99adbfaaec
-SHA1: 761e96a76153ac9ee31eced4ae552620367a8be2
-SHA256: bf214b6bd4cdd690d93888ed76c055f90748862bf5f3c549b293fc948c71cb13
+Version: 0.1.41
+Installed-Size: 484
+Filename: ./debs/me.nepeta.relocate_0.1.41_iphoneos-arm64.deb
+Size: 85484
+MD5sum: ecebae76bf41dfe8ebad83974c3e3602
+SHA1: 04d6c719f60aa1f9daa753b620ae8585c0e69626
+SHA256: 38c36b6814c4d2eb89a44a56e887e05557e79ca096e71c29c62d1e8ffe1ea67b
 
 Package: xyz.cypwn.applist
 Maintainer: CyPwn
