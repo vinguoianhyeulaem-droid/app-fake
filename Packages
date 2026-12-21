@@ -1,3 +1,19 @@
+Package: com.example.vcamios
+Name: VCAM iOS
+Description: Native image selector and experimental photo capture tweak for iOS 15.
+Maintainer: VCAM
+Author: VCAM
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, com.rpetrich.rocketbootstrap
+Architecture: iphoneos-arm64
+Version: 0.2.7
+Installed-Size: 428
+Filename: ./debs/com.example.vcamios_0.2.7_iphoneos-arm64.deb
+Size: 79916
+MD5sum: 0cd779819978c5a90dd4579b73b42a11
+SHA1: 909ebb614a1ed08dc7263871263ac3d198201645
+SHA256: 7bf089f64efbc02f75b913ca37f5bcc4fd14d31c5f8848f9810d310485a8bf95
+
 Package: me.nepeta.relocate
 Name: TNG GPS
 Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 15.0)
@@ -7,12 +23,12 @@ Author: Nepeta
 Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.1.45
-Installed-Size: 516
+Installed-Size: 420
 Filename: ./debs/me.nepeta.relocate_0.1.45_iphoneos-arm64.deb
-Size: 100656
-MD5sum: eab90b8ae0d1bae18998e6475467d535
-SHA1: 4b3460cd3b9613d8d045da60a892759349a8e5a3
-SHA256: 8cd0ee2a09c19cfc805fad36311f8ffd5e7481a642712bb0038e27adde1ef4fd
+Size: 91960
+MD5sum: 72fa0489386f227a594bcccb78528313
+SHA1: adb2a6d59a4c2f15069d65744a4c8abdfc1d097b
+SHA256: 113c6d02ffa08151b3a0206a63c9823fcd182e84e9441b19518d0e82e58dbf9e
 
 Package: xyz.cypwn.applist
 Maintainer: CyPwn
