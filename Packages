@@ -6,13 +6,13 @@ Author: VCAM
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, com.rpetrich.rocketbootstrap
 Architecture: iphoneos-arm64
-Version: 0.2.7
-Installed-Size: 428
-Filename: ./debs/com.example.vcamios_0.2.7_iphoneos-arm64.deb
-Size: 79916
-MD5sum: 0cd779819978c5a90dd4579b73b42a11
-SHA1: 909ebb614a1ed08dc7263871263ac3d198201645
-SHA256: 7bf089f64efbc02f75b913ca37f5bcc4fd14d31c5f8848f9810d310485a8bf95
+Version: 0.2.9
+Installed-Size: 444
+Filename: ./debs/com.example.vcamios_0.2.9_iphoneos-arm64.deb
+Size: 85328
+MD5sum: 60dd5a69d9b7d4a048f4ef7c61705b06
+SHA1: fd67630e328c59bec9b5829eb5b308d3e889b7be
+SHA256: 4ab4a1a31a95bbbe2da023b3fa305d9632330f1a848bbd973d0414ff5fbd814b
 
 Package: me.nepeta.relocate
 Name: TNG GPS
